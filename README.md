@@ -48,3 +48,23 @@ public class SimpleVotingSystem {
         scanner.close();
     }
 }
+
+//OUTPUT
+
+Welcome to the Voting System!
+Candidates:
+1. Alice
+2. Bob
+3. Charlie
+Enter number of voters:
+3
+Voter 1, enter candidate number: 1
+Voter 2, enter candidate number: 1
+Voter 3, enter candidate number: 3
+
+Voting Results:
+Alice: 2 votes
+Bob: 0 votes
+Charlie: 1 votes
+
+Winner: Alice
